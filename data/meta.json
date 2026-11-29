@@ -1,18 +1,18 @@
 {
- "last_run": "2026-11-29T01:24:42Z",
- "mode": "hot",
- "total": 3915,
- "new_this_run": 12,
- "seen_this_run": 273,
+ "last_run": "2026-11-29T11:01:32Z",
+ "mode": "full",
+ "total": 3854,
+ "new_this_run": 1,
+ "seen_this_run": 204,
  "sources": {
-  "linkedin": 3417,
-  "indeed": 299,
+  "linkedin": 3362,
+  "indeed": 293,
   "himalayas": 138,
-  "ashby": 92,
+  "ashby": 91,
   "glassdoor": 81,
-  "naukri": 49,
+  "naukri": 48,
   "greenhouse": 36,
-  "workable": 26,
+  "workable": 25,
   "bayt": 19,
   "arbeitnow": 19,
   "lever": 16,
@@ -21,14 +21,14 @@
   "recruitee": 2
  },
  "boards": {
-  "ashby": 3207,
-  "greenhouse": 5400,
+  "ashby": 3470,
+  "greenhouse": 6302,
   "lever": 290,
-  "workable": 4937,
-  "recruitee": 1054
+  "workable": 5985,
+  "recruitee": 1381
  },
  "hot_boards": {
-  "ashby": 117,
+  "ashby": 118,
   "greenhouse": 49,
   "lever": 9,
   "workable": 35,
