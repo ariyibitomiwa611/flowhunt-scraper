@@ -1,11 +1,11 @@
 {
- "last_run": "2026-12-06T10:57:23Z",
- "mode": "full",
- "total": 3528,
- "new_this_run": 18,
- "seen_this_run": 227,
+ "last_run": "2026-12-06T13:38:39Z",
+ "mode": "hot",
+ "total": 3531,
+ "new_this_run": 3,
+ "seen_this_run": 199,
  "sources": {
-  "linkedin": 3039,
+  "linkedin": 3042,
   "indeed": 288,
   "himalayas": 135,
   "ashby": 85,
@@ -16,7 +16,7 @@
   "workable": 22,
   "lever": 21,
   "bayt": 18,
-  "jobicy": 16,
+  "jobicy": 17,
   "hackernews": 8,
   "recruitee": 4
  },
