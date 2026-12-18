@@ -1,12 +1,12 @@
 {
- "last_run": "2026-12-18T15:05:52Z",
+ "last_run": "2026-12-18T20:38:34Z",
  "mode": "hot",
- "total": 2620,
- "new_this_run": 21,
- "seen_this_run": 220,
+ "total": 2648,
+ "new_this_run": 54,
+ "seen_this_run": 285,
  "sources": {
-  "linkedin": 2121,
-  "indeed": 298,
+  "linkedin": 2148,
+  "indeed": 300,
   "himalayas": 131,
   "ashby": 82,
   "glassdoor": 76,
