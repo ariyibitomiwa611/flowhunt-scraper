@@ -1,11 +1,11 @@
 {
- "last_run": "2026-12-19T05:25:56Z",
- "mode": "hot",
- "total": 2603,
- "new_this_run": 34,
- "seen_this_run": 284,
+ "last_run": "2026-12-19T08:41:22Z",
+ "mode": "full",
+ "total": 2626,
+ "new_this_run": 23,
+ "seen_this_run": 268,
  "sources": {
-  "linkedin": 2105,
+  "linkedin": 2128,
   "indeed": 299,
   "himalayas": 131,
   "ashby": 82,
