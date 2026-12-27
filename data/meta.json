@@ -1,11 +1,11 @@
 {
- "last_run": "2026-12-27T06:01:05Z",
- "mode": "hot",
- "total": 2563,
- "new_this_run": 34,
- "seen_this_run": 296,
+ "last_run": "2026-12-27T09:33:21Z",
+ "mode": "full",
+ "total": 2571,
+ "new_this_run": 8,
+ "seen_this_run": 272,
  "sources": {
-  "linkedin": 2091,
+  "linkedin": 2098,
   "indeed": 279,
   "himalayas": 136,
   "ashby": 76,
@@ -16,22 +16,22 @@
   "arbeitnow": 21,
   "jobicy": 19,
   "bayt": 18,
-  "workable": 17,
+  "workable": 18,
   "hackernews": 9,
   "recruitee": 4
  },
  "boards": {
   "ashby": 3687,
-  "greenhouse": 6709,
+  "greenhouse": 7008,
   "lever": 292,
-  "workable": 6501,
-  "recruitee": 1447
+  "workable": 6538,
+  "recruitee": 1448
  },
  "hot_boards": {
   "ashby": 134,
   "greenhouse": 58,
   "lever": 12,
-  "workable": 36,
+  "workable": 37,
   "recruitee": 6
  }
 }
